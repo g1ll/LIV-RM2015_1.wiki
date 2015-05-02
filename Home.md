@@ -1,6 +1,6 @@
 Welcome to the LIV-RM2015_1 wiki!
 
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
     <head>
         <title>RM Aula 11</title>
@@ -258,4 +258,4 @@ Welcome to the LIV-RM2015_1 wiki!
                 x+=5;
         });
     </script>
-</html>`
+</html>
