@@ -1,5 +1,4 @@
-Welcome to the LIV-RM2015_1 wiki!
-
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -259,3 +258,4 @@ Welcome to the LIV-RM2015_1 wiki!
         });
     </script>
 </html>
+```html
